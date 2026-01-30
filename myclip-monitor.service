@@ -1,0 +1,12 @@
+[Unit]
+Description=myclip - Personal Clipboard Manager Monitor
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/myclip --quiet --max-history 100
+Restart=on-failure
+RestartSec=5s
+
+[Install]
+WantedBy=default.target
